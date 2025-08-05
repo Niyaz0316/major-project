@@ -1,8 +1,15 @@
-<<<<<<< HEAD
-# Secure Auth App
+#This is the major project of my ediglobe(june-july) course.
 
-Includes email verification, password reset, session management, and rate limiting.
-=======
-# major-project
-secure-Auth-Major_project
->>>>>>> 5835009863fd279c5144e07fcf06111e0068e8f3
+#Secure Web Application Development - 
+                                   Build a simple web application (sign-up & login page) with a focus on security, implementing measures like input validation, session management, and protection against common web                                      vulnerabilities (e.g., SQL injection, XSS, etc)
+
+#url of the website: https://major-project-secureauth.onrender.com/signup
+
+#TECHNOLOGY STACK
+•	Backend: Node.js
+•	Database: MongoDB (via MongoDB Atlas or local)
+•	Frontend: HTML, Tailwind CSS 
+•	Deployment : Render
+
+#contact :
+   gmail : niyazhnayakodi@gmail.com
